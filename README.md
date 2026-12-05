@@ -7,7 +7,7 @@ Proyecto desarrollado según la metodología CRISP-DM.
 - **Datos:** *Online Shoppers Purchasing Intention Dataset* — Sakar, C. y Kastro, Y. (2018). UCI Machine
   Learning Repository. DOI: [10.24432/C5F88Q](https://doi.org/10.24432/C5F88Q). Licencia CC BY 4.0.
 - **Técnica:** clasificación (variable objetivo `Revenue`). Semilla aleatoria: **6**.
-- **App publicada:** _pegar aquí la URL de Render_ · respaldo: _pegar aquí la URL de Streamlit Cloud_
+- **App publicada:** [https://solemne3-grupo-6-azthvz7ob2pftwancsivsc.streamlit.app](https://solemne3-grupo-6-azthvz7ob2pftwancsivsc.streamlit.app)
 
 > La app usa planes gratuitos: si nadie la visitó recientemente, **la primera carga puede tardar alrededor de un minuto**.
 
